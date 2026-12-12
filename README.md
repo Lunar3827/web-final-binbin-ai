@@ -20,7 +20,7 @@
 |---|---|---|---|---|
 | TMDB | TMDB | https://api.themoviedb.org/3/movie/now_playing?api_key=KEY&language=ko-KR | TMDB_KEY | 보드, 상세, 박스오피스(포스터) |
 | KOBIS | 영화진흥위원회 | https://www.kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=KEY&targetDt=YYYYMMDD | KOBIS_KEY | 박스오피스 |
-| 플러스원 API | The New York Times | https://api.nytimes.com/svc/search/v2/articlesearch.json?begin_date=YYYYMMDD&end_date=YYYYMMDD&api-key=KEY | DATA_GO_KR_KEY | 플러스원 |
+| Article Search API | The New York Times | https://api.nytimes.com/svc/search/v2/articlesearch.json?begin_date=YYYYMMDD&end_date=YYYYMMDD&api-key=KEY | DATA_GO_KR_KEY | 플러스원 |
 
 ## 기능 확인표
 | 기능 | 상태(완성, 일부, 없음) | 시연 방법 |
