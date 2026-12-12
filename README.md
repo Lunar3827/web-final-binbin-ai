@@ -13,7 +13,7 @@
 | 보드 | index.html, board.js, board.css | API 요청으로 TMDB에서 현재 상영중인 영화 리스트를 가져와 포스터이미지와 함께 띄웁니다. 검색 기능과 정렬 기능, 찜 기능도 제공합니다.|
 | 박스오피스 | boxoffice.html, boxoffice.js, boxoffice.css | API 요청으로 KOBIS에서 어제 날짜 기준 박스오피스 리스트를 가져와 TMDB 포스터 이미지와 함께 띄웁니다. |
 | 상세 | detail.html, detail.js, detail.css | 각 영화의 자세한 정보를 제공하는 페이지입니다. 보드 내부에있는 각 영화 카드를 클릭하여 접근할 수 있습니다. |
-| 플러스원 | pages/binbin-ai/index.html, app.js, style.css | Article Search API를 사용해 어제 날짜 기준 기사, 사용자가 검색한 영화 개봉일 기준 기사, 사용자가 검색한 날짜 기준 기사를 보여줍니다. |
+| 플러스원 | pages/binbin-ai/ | Article Search API를 사용해 어제 날짜 기준 기사, 사용자가 검색한 영화 개봉일 기준 기사, 사용자가 검색한 날짜 기준 기사를 보여줍니다. |
 
 ## 사용 API
 | API | 제공기관 | 대표 요청 주소(키 자리는 KEY) | 키 이름 | 쓰는 페이지 |
